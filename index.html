@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio - Rendy Dwi Firmansyah</title>
+
+  <!-- CSS External -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- CSS Internal -->
+  <style>
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #ecf0f1;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 30px 20px;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rendy Dwi Firmansyah</h1>
+    <p>XI RPL B | 29</p>
+  </header>
+
+  <nav>
+    <a href="#tentang">Tentang Saya</a>
+    <a href="#keahlian">Keahlian</a>
+    <a href="#proyek">Game</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <section id="tentang">
+    <h2>Tentang Saya</h2>
+      <img src="rendy foto.jpeg" alt="rendy foto" class="rendy-foto">
+    <p style="color: black;">
+     Nama saya Rendy. Saya adalah siswa kelas 11 yang menyukai aktivitas bermain futsal dan juga bermain game. 
+      Saya suka mencoba hal-hal baru di dunia teknologi dan ingin belajar lebih banyak tentang pembuatan website.
+    </p>
+  </section>
+
+  <section id="keahlian">
+    <h2>Keahlian</h2>
+    <ul>
+      <li>Futsal</li>
+      <li>Bermain PS</li>
+      <li>Mengaji</li>
+      <li>Belajar</li>
+    </ul>
+  </section>
+
+  <section id="proyek">
+  <h2>Game Favorit Saya</h2>
+
+  <div class="project-card">
+    <h3>PES 2021</h3>
+    <p>Saya suka bermain PES karena grafisnya keren dan gameplay-nya realistis. Game ini juga seru untuk dimainkan bareng teman-teman.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Mobile Legends</h3>
+    <p>Game MOBA yang seru dan menantang. Saya biasanya bermain sebagai role marksman atau assassin. Strategi tim jadi kunci kemenangan.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Free Fire</h3>
+    <p>Game battle royale ringan yang bisa dimainkan di HP. Saya suka karena cepat, penuh aksi, dan banyak event seru setiap minggu.</p>
+  </div>
+</section>
+
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <form>
+      <label for="nama">Nama:</label><br />
+      <input type="text" id="nama" name="nama" /><br /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" /><br /><br />
+
+      <label for="pesan">Pesan:</label><br />
+      <textarea id="pesan" name="pesan" rows="4"></textarea><br /><br />
+
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Rendy Dwi Firmansyah. All rights reserved.</p>
+  </footer>
+</body>
+</html>
